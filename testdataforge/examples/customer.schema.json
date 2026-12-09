@@ -1,0 +1,41 @@
+{
+  "fields": {
+    "customer_id": {
+      "type": "uuid"
+    },
+    "full_name": {
+      "type": "name"
+    },
+    "email": {
+      "type": "email",
+      "domain": "example.test"
+    },
+    "age": {
+      "type": "integer",
+      "min": 18,
+      "max": 90
+    },
+    "account_balance": {
+      "type": "decimal",
+      "min": 0,
+      "max": 25000,
+      "precision": 2
+    },
+    "created_on": {
+      "type": "date",
+      "start": "2020-01-01",
+      "end": "2026-12-31"
+    },
+    "is_active": {
+      "type": "boolean"
+    },
+    "segment": {
+      "type": "choice",
+      "choices": [
+        "retail",
+        "business",
+        "premium"
+      ]
+    }
+  }
+}
